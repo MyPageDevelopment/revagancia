@@ -8,7 +8,7 @@ type NavItem = {
 
 const NAV_ITEMS: NavItem[] = [
   { label: 'Inicio', href: '#inicio' },
-  { label: 'Música y Videos', href: '#musica-y-videos' },
+  { label: 'Shows y Música', href: '#musica-y-videos' },
   // { label: 'Tour', href: '#tour' },
   { label: 'Artistas', href: '#artistas' },
   { label: 'Contacto', href: '#contacto' },

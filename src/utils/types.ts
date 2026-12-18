@@ -16,3 +16,11 @@ export interface BandMember {
   comment?: string
   instagramUrl?: string
 }
+
+export interface ShowVideo {
+  id: string
+  platform: 'youtube' | 'instagram'
+  label: string
+  title: string
+  url: string
+}

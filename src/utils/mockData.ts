@@ -1,4 +1,4 @@
-import type { BandMember, TourDate } from './types'
+import type { BandMember, ShowVideo, TourDate } from './types'
 
 export const tourDates: TourDate[] = [
   {
@@ -54,15 +54,6 @@ export const bandMembers: BandMember[] = [
     instagramUrl: 'https://www.instagram.com/tatan.cm/',
   },
   {
-    id: 'guitarrista2',
-    name: 'Herector',
-    role: 'Guitarra',
-    photoUrl: '/images/members/guitarrista2.jpg',
-    photoPosition: 'center 75%',
-    comment: '¡Marcando el ritmo y la cadencia villera para que la bailanta no pare nunca!',
-    instagramUrl: 'https://www.instagram.com/_hector.__/',
-  },
-  {
     id: 'bajista',
     name: 'Diego',
     role: 'Bajo',
@@ -97,5 +88,29 @@ export const bandMembers: BandMember[] = [
     photoPosition: 'center 72%',
     comment: '100% NEGRO BATUQUERO Y CUMBIERO',
     instagramUrl: 'https://www.instagram.com/ahumada_r_/',
+  },
+]
+
+export const showVideos: ShowVideo[] = [
+  {
+    id: 'yt-short-OWcG6DmOxKY',
+    platform: 'youtube',
+    label: 'YouTube Short',
+    title: 'Revagancia en vivo — YouTube Short',
+    url: 'https://www.youtube.com/shorts/OWcG6DmOxKY',
+  },
+  {
+    id: 'ig-reel-DffHzkdhbtx',
+    platform: 'instagram',
+    label: 'Show en Vivo · Reel',
+    title: 'Show en vivo — Revagancia (Instagram Reel 1)',
+    url: 'https://www.instagram.com/p/DffHzkdhbtx/',
+  },
+  {
+    id: 'ig-reel-Dfzgs8-BoWl',
+    platform: 'instagram',
+    label: 'Show en Vivo · Reel',
+    title: 'Show en vivo — Revagancia (Instagram Reel 2)',
+    url: 'https://www.instagram.com/p/Dfzgs8-BoWl/',
   },
 ]

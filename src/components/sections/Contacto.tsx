@@ -121,11 +121,10 @@ export default function Contacto() {
                     key={type}
                     type="button"
                     onClick={() => setSelectedType(type)}
-                    className={`px-3.5 py-2.5 rounded-xl text-xs font-bold text-left transition-all duration-300 border cursor-pointer ${
-                      selectedType === type
+                    className={`px-3.5 py-2.5 rounded-xl text-xs font-bold text-left transition-all duration-300 border cursor-pointer ${selectedType === type
                         ? 'bg-fuchsia-600/25 border-fuchsia-400 text-white shadow-[0_0_15px_rgba(217,70,239,0.35)]'
                         : 'bg-neutral-950/60 border-white/10 text-neutral-300 hover:border-white/30 hover:bg-white/5'
-                    }`}
+                      }`}
                   >
                     {type}
                   </button>
@@ -145,11 +144,10 @@ export default function Contacto() {
                     key={loc}
                     type="button"
                     onClick={() => setSelectedLocation(loc)}
-                    className={`px-3.5 py-2.5 rounded-xl text-xs font-bold text-left transition-all duration-300 border cursor-pointer ${
-                      selectedLocation === loc
+                    className={`px-3.5 py-2.5 rounded-xl text-xs font-bold text-left transition-all duration-300 border cursor-pointer ${selectedLocation === loc
                         ? 'bg-amber-500/25 border-amber-400 text-white shadow-[0_0_15px_rgba(245,158,11,0.35)]'
                         : 'bg-neutral-950/60 border-white/10 text-neutral-300 hover:border-white/30 hover:bg-white/5'
-                    }`}
+                      }`}
                   >
                     {loc}
                   </button>
@@ -281,7 +279,7 @@ export default function Contacto() {
               <div className="flex items-start gap-3">
                 <FaBolt className="text-lime-400 mt-1 shrink-0 text-sm" />
                 <p className="text-xs text-neutral-300 leading-snug">
-                  <strong className="text-white">Show 100% en vivo:</strong> 7 músicos en escena,
+                  <strong className="text-white">Show 100% en vivo:</strong> 6 músicos en escena,
                   covers clásicos y todo el descontrol villero sin pistas.
                 </p>
               </div>
